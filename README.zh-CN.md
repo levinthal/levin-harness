@@ -4,10 +4,10 @@
   <img src="assets/wordmark-color-on-dark.png#gh-dark-mode-only" width="320" alt="Lévin™ Harness" />
 </h1>
 
-<p align="center"><strong>让科学发现可编程。</strong></p>
+<h2 align="center">让科学发现可编程。</h2>
 
 <p align="center">
-  面向蛋白质设计与科学研究的智能体工作台。<br />
+  <strong>Lévin™ Harness</strong> 是面向蛋白质设计与科学研究的智能体工作台。<br />
   将插件、Workflow、分子上下文、项目知识与托管计算连接到同一个工作区。
 </p>
 
@@ -20,9 +20,9 @@
   <a href="https://github.com/levinthal/levin-harness/issues/new/choose">问题反馈</a>
 </p>
 
-## Plugins · Workflows · Auto Research
+## 插件 · Workflow · Auto Research
 
-Lévin™ Harness 把科学工具连接成能够持续推进的研究过程：**用插件扩展能力，用 Workflow 沉淀方法，把持续工作交给项目主管协调**。知识库提供原始依据，经验系统将有用的 Lessons 提炼为后续任务可复用的 Skills。
+**Lévin™ Harness** 是一个 AI 智能体工作区，把科学工具连接成能够持续推进的研究过程：**用插件扩展能力，用 Workflow 沉淀方法，把持续工作交给项目主管协调**。知识库提供原始依据，经验系统将有用的 Lessons 提炼为后续任务可复用的 Skills。支持 macOS（Apple 芯片）与 Windows（x64），并可通过 SSH 调用远程 Linux GPU 服务器。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/system-overview-zh-dark.png" />

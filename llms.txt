@@ -1,0 +1,43 @@
+# Lévin™ Harness
+
+> Lévin™ Harness is an agentic workbench for protein design and scientific research. It connects scientific plugins (AlphaFold 3, ProteinMPNN, RFD4-Proteina, BindCraft2, BoltzGen, Protenix, PyRosetta, OpenMM and more), reusable Workflows, Auto Research with a project supervisor, project Knowledge with cited source passages, and managed compute (local or remote Linux GPU over SSH) in one desktop workspace for macOS and Windows.
+> Website: https://levinthal.design/ · Releases: https://github.com/levinthal/levin-harness/releases · Feedback: https://github.com/levinthal/levin-harness/issues/new/choose
+
+Lévin™ Harness is proprietary desktop software. This repository hosts official releases, product information, legal documents and user feedback. The application source code is not public; GitHub's "Download ZIP" and auto-generated "Source code" archives contain documentation, images and examples only, not the application.
+
+## Key facts
+
+- **Product**: Lévin™ Harness (also written "Levin Harness"), an AI agent workspace for protein design and scientific research.
+- **Tagline**: Make scientific discovery programmable.
+- **Platforms**: macOS (Apple silicon, `.dmg`) and Windows (x64, `.exe`). No Linux desktop installer; Linux machines serve as remote compute hosts over SSH.
+- **License**: Proprietary. Preview is free for non-commercial use under the Terms of Service; modification, redistribution and commercial use require written permission. Integrated tools retain their own licenses.
+- **Data**: Projects, conversations, settings and API keys are stored locally by default. Task content is sent to the model provider you configure; remote jobs may transfer inputs to your selected compute host.
+- **Models**: Bring your own model — any supported provider or compatible endpoint, including private or self-hosted services.
+- **Scientific caveat**: Predictions and screening metrics are computational evidence. Experimental binding and biological function require experimental validation.
+
+## Capabilities
+
+- **Scientific plugins**: generation and binder design (RFD4-Proteina, BindCraft2, BoltzGen, PXDesign), sequence design (ProteinMPNN, FAMPNN, LigandMPNN), structure prediction (AlphaFold 3, Protenix), assessment and simulation (ThermoMPNN, MolProbity, PyRosetta, OpenMM). Plugins bundle Skills, MCP tools and managed runtimes. Plugin Creator and a Python SDK help package new tools.
+- **Workflows**: compose MCP tools, Skills, subagents, manual review, other Workflows and dashboards on a canvas; Build turns the graph into a callable Skill.
+- **Auto Research**: set an objective, constraints, completion evidence and a budget; a project supervisor delegates to goal-driven sessions, uses background Jobs, and resumes eligible managed work after relaunch. Inspect and steer in Managed Center.
+- **Knowledge**: collect papers, protocols, links, folders and files; retrieve original passages with source citations; navigate with folder Wikis.
+- **Experience → Skills**: with learning enabled, completed conversations and corrections supply Lessons, which are distilled into learned Skills with prerequisites, procedures, pitfalls and verification steps.
+- **Molecular workspace**: bring structures, chain/residue selections and measurements into the conversation as structured references; inspect in Mol*.
+
+## Pages
+
+- [README (English)](https://github.com/levinthal/levin-harness/blob/main/README.md): full product overview, plugin catalog, Workflow example, download and FAQ.
+- [README (简体中文)](https://github.com/levinthal/levin-harness/blob/main/README.zh-CN.md): Chinese product overview.
+- [Support](https://github.com/levinthal/levin-harness/blob/main/SUPPORT.md): what to include in a useful bug report or feature request.
+- [License notice](https://github.com/levinthal/levin-harness/blob/main/LICENSE.md): proprietary license summary, English and 中文.
+- [Terms of Service](https://github.com/levinthal/levin-harness/blob/main/TERMS.md) · [用户服务协议](https://github.com/levinthal/levin-harness/blob/main/TERMS.zh-CN.md): V1.0, effective September 10, 2026. Chinese text prevails where versions differ.
+- [Privacy Policy](https://github.com/levinthal/levin-harness/blob/main/PRIVACY.md) · [隐私政策](https://github.com/levinthal/levin-harness/blob/main/PRIVACY.zh-CN.md).
+- [Example Workflow source](https://github.com/levinthal/levin-harness/blob/main/examples/binder-design-review.workflow.json): a binder-design protocol template with review gates; documentation example, not executed or scientifically validated.
+- [Releases](https://github.com/levinthal/levin-harness/releases): version-independent download link for macOS and Windows installers.
+- [Website](https://levinthal.design/) · [Documentation](https://levinthal.design/docs.html) · [Plugin catalog](https://levinthal.design/plugins.html) · [Workflows](https://levinthal.design/workflows.html) · [Molecular workspace](https://levinthal.design/molecular-workspace.html)
+
+## Community
+
+- Issues (English and Chinese welcome): https://github.com/levinthal/levin-harness/issues/new/choose
+- Discord: https://discord.gg/yENT5KyBT
+- Feishu community: https://applink.feishu.cn/client/chat/chatter/add_by_link?link_token=93blb389-88ea-4c04-a071-fbff366977ae&qr_code=true
