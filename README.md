@@ -4,10 +4,10 @@
   <img src="assets/wordmark-color-on-dark.png#gh-dark-mode-only" width="320" alt="Lévin™ Harness" />
 </h1>
 
-<p align="center"><strong>Make scientific discovery programmable.</strong></p>
+<h2 align="center">Make scientific discovery programmable.</h2>
 
 <p align="center">
-  An agentic workbench for protein design and scientific research.<br />
+  <strong>Lévin™ Harness</strong> is an agentic workbench for protein design and scientific research.<br />
   Connect plugins, Workflows, molecular context, project Knowledge and managed compute in one place.
 </p>
 
@@ -20,9 +20,9 @@
   <a href="https://github.com/levinthal/levin-harness/issues/new/choose">Feedback</a>
 </p>
 
-## Plugins. Workflows. Auto Research.
+## Plugins · Workflows · Auto Research
 
-Lévin™ Harness connects scientific tools into research that can keep moving: **extend capabilities with plugins, compose methods as Workflows, and delegate ongoing work to a project supervisor**. Project Knowledge grounds decisions in source material; the experience system turns useful Lessons into Skills for future tasks.
+**Lévin™ Harness** is an AI agent workspace that connects scientific tools into research that can keep moving: **extend capabilities with plugins, compose methods as Workflows, and delegate ongoing work to a project supervisor**. Project Knowledge grounds decisions in source material; the experience system turns useful Lessons into Skills for future tasks. It runs on macOS (Apple silicon) and Windows (x64), and can drive a remote Linux GPU host over SSH.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/system-overview-dark.png" />
